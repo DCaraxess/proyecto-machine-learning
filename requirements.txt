@@ -1,0 +1,23 @@
+# Versiones con las que se probó el notebook (Python 3.12).
+# Para instalarlas en local: pip install -r requirements.txt
+#
+# En Colab no hace falta usar este archivo: el notebook instala Ultralytics y
+# Albumentations, y el resto (incluido PyTorch para GPU) ya viene en Colab.
+
+# Modelos YOLO y aumentación de datos
+ultralytics==8.4.222
+albumentations==2.0.8
+
+# PyTorch. Para usar una GPU NVIDIA en local, instale antes la versión con CUDA
+# siguiendo https://pytorch.org/get-started/locally/
+torch==2.15.0
+torchvision==0.29.2
+
+# Análisis de datos y gráficos
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+PyYAML==6.0.4
+
+# Para abrir el notebook en VS Code o Jupyter
+ipykernel==7.4.0

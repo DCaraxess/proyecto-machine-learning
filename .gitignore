@@ -1,0 +1,19 @@
+# Dataset
+datasets/
+*.zip
+
+# Pesos de los modelos
+*.pt
+
+# Entrenamientos de Ultralytics
+runs/
+
+# Resultados de la prueba rápida
+resultados_rapido/
+Modo_rapido/
+
+# Python y Jupyter
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
