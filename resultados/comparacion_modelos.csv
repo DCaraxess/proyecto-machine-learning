@@ -1,0 +1,3 @@
+modelo,experimento,val_mAP50-95,mAP50,mAP50-95,precision,recall,minutos
+YOLO26n,B_por_defecto_100pct,0.5287,0.7674,0.5565,0.8648,0.7092,22.9
+YOLO11n,yolo11n_B_por_defecto_100pct,0.5313,0.784,0.5717,0.8577,0.7366,23.4

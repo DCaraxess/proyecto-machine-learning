@@ -1,0 +1,20 @@
+RESUMEN DE RESULTADOS (mAP50-95 en prueba, salvo que se indique otra cosa)
+Entrenamiento: 50 épocas, imgsz=640, batch=16, seed=42, modelo=yolo26n.pt
+
+Experimento 1: efecto de la aumentación (700 imágenes)
+  A_sin_aumentacion  0.495  (diferencia con A: +0.000)
+  B_por_defecto      0.556  (diferencia con A: +0.061)
+  C_fuerte           0.527  (diferencia con A: +0.032)
+  Mejor configuración con aumentación (según validación): B_por_defecto
+
+Experimento 2: sin aumentación y con B_por_defecto
+   25% de los datos: sin = 0.429 | con = 0.493 | diferencia = +0.064
+   50% de los datos: sin = 0.470 | con = 0.523 | diferencia = +0.053
+  100% de los datos: sin = 0.495 | con = 0.556 | diferencia = +0.061
+
+Mejor modelo (según validación): B_por_defecto_100pct
+  mAP50 = 0.767 | mAP50-95 = 0.556 | precisión = 0.865 | recall = 0.709
+  Clase con mayor mAP50-95: Person (0.822)
+  Clase con menor mAP50-95: no_goggle (0.101)
+
+Tiempo de los experimentos 1 y 2: 118 minutos
